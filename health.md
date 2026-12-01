@@ -1,11 +1,11 @@
 # Stream health
 
-_Last checked 2026-11-25 14:28 UTC_
+_Last checked 2026-12-01 22:42 UTC_
 
-- Channels in playlist: **1209**
-- Failed this run: **20**
+- Channels in playlist: **1205**
+- Failed this run: **19**
 - Healed this run: **2**
-- Removed this run: **6**
+- Removed this run: **4**
 
 When a channel fails twice in a row we first try to heal it with a fresh URL from upstream sources (iptv-org, Free-TV). Only channels with no working replacement are moved to `removed.m3u`.
 
@@ -13,26 +13,22 @@ When a channel fails twice in a row we first try to heal it with a fresh URL fro
 
 | Reason | Channels |
 | --- | ---: |
-| http 404 | 12 |
-| connectionerror | 3 |
+| http 404 | 13 |
 | connect timeout | 3 |
-| http 530 | 1 |
-| http 403 (blocked) | 1 |
+| connectionerror | 3 |
 
 ## Healed this run
 
 | Channel | New source | New URL |
 | --- | --- | --- |
-| ATV (1080p) | iptv-org | https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8 |
-| Scripps News (1080p) | iptv-org | https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8 |
+| Outdoor Channel (1080p) | iptv-org | https://freem3u.xyz/api/live/play.m3u8?vid=216 |
+| Zee One (1080p) | iptv-org | https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8 |
 
 ## Removed this run
 
 | Channel | Last error |
 | --- | --- |
-| Al Masirah (720p) [Not 24/7] | http 404 |
-| Hala London (1080p) | http 404 |
-| Starnet (480p) | http 404 |
-| The Johnny Carson Show (720p) | http 404 |
-| Wanted: Dead or Alive (720p) | http 404 |
-| ausbiz TV (720p) [Not 24/7] | connectionerror |
+| Al Masirah Mubacher (642p) [Not 24/7] | http 404 |
+| Dhamma TV (720p) [Not 24/7] | connect timeout |
+| Kaloopy TV (1080p) | connect timeout |
+| Talkin Live Classics TV (480p) | http 404 |
